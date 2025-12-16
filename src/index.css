@@ -1,0 +1,65 @@
+/* --- Global Reset & Theme --- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+:root {
+  --bg: #F4EDE3;
+  --bg-light: #FFFDFB;
+  --text: #2C2A29;
+  --accent: #D7C4AD;
+  --accent-dark: #C79A6A;
+  --border-light: #E8DCC8;
+}
+
+/* Body & font */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Links */
+a {
+  font-weight: 500;
+  color: var(--accent-dark);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--accent);
+}
+
+/* Buttons */
+button {
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--accent-dark);
+  color: var(--bg-light);
+  cursor: pointer;
+  transition: background 0.25s, border-color 0.25s;
+}
+
+button:hover {
+  background-color: #b98754;
+  border-color: var(--accent-dark);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px solid var(--accent);
+}
